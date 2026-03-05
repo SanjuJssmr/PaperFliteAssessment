@@ -54,7 +54,7 @@ public class CustomerController {
     @PutMapping("/update")
     public ResponseEntity<CustomerEntity> updateCustomer(@RequestBody CustomerEntity customerData) {
         try {
-            logger.info("Starting update for customer Id: {}", customerData.getId());
+            logger.info("Starting update for hey customer Id: {}", customerData.getId());
 
             CustomerEntity updatedData = customerService.updateCustomer(customerData);
             if (updatedData != null) {
